@@ -1,0 +1,14 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Launch AI Chatbot Server",
+      "request": "launch",
+      "mainClass": "Main",
+      "classPaths": ["${workspaceFolder}/out"],
+      "preLaunchTask": "1. Compile Java",
+      "console": "integratedTerminal"
+    }
+  ]
+}

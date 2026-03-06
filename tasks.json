@@ -1,0 +1,28 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "1. Compile Java",
+      "type": "shell",
+      "command": "mkdir -p out && javac src/ChatBotService.java src/Main.java -d out",
+      "group": "build",
+      "presentation": {
+        "reveal": "always",
+        "panel": "shared"
+      },
+      "problemMatcher": "$javac"
+    },
+    {
+      "label": "2. Run Server",
+      "type": "shell",
+      "command": "java -cp out Main",
+      "group": "test",
+      "dependsOn": "1. Compile Java",
+      "presentation": {
+        "reveal": "always",
+        "panel": "shared"
+      },
+      "problemMatcher": []
+    }
+  ]
+}
